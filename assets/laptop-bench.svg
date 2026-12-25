@@ -1,0 +1,133 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 600" width="560" height="600">
+  <defs>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M40 0H0V40" fill="none" stroke="#bfd3d5" stroke-width="1"/>
+    </pattern>
+    <g id="screw">
+      <circle r="6" fill="#f4f8f8" stroke="#10242b" stroke-width="2"/>
+      <path d="M-3 0H3M0-3V3" stroke="#10242b" stroke-width="1.6" stroke-linecap="round"/>
+    </g>
+    <path id="blade" d="M0-9C7-13 12-22 9-32C3-32-5-25-6-10Z" fill="#5d7f87"/>
+  </defs>
+
+  <!-- Work mat -->
+  <rect width="560" height="600" rx="18" fill="#d2e1e2"/>
+  <rect x="20" y="20" width="520" height="560" fill="url(#grid)"/>
+  <rect x="20" y="20" width="520" height="560" fill="none" stroke="#bfd3d5"/>
+
+  <!-- Screen half -->
+  <rect x="44" y="40" width="372" height="246" rx="14" fill="#10242b"/>
+  <circle cx="230" cy="49" r="2.5" fill="#5d7f87"/>
+  <rect x="56" y="58" width="348" height="214" rx="3" fill="#18363f"/>
+  <rect x="56" y="58" width="348" height="24" fill="#22454f"/>
+  <rect x="68" y="66" width="62" height="8" rx="4" fill="#9fc9cf"/>
+  <rect x="142" y="66" width="44" height="8" rx="4" fill="#4f737b"/>
+  <g fill="#3d626b">
+    <rect x="70" y="100" width="10" height="7" rx="3"/><rect x="70" y="120" width="10" height="7" rx="3"/>
+    <rect x="70" y="140" width="10" height="7" rx="3"/><rect x="70" y="160" width="10" height="7" rx="3"/>
+    <rect x="70" y="180" width="10" height="7" rx="3"/><rect x="70" y="200" width="10" height="7" rx="3"/>
+    <rect x="70" y="220" width="10" height="7" rx="3"/><rect x="70" y="240" width="10" height="7" rx="3"/>
+  </g>
+  <g fill="#7fc3cc">
+    <rect x="96" y="99" width="52" height="9" rx="4.5"/><rect x="116" y="119" width="36" height="9" rx="4.5"/>
+    <rect x="136" y="159" width="44" height="9" rx="4.5"/><rect x="116" y="199" width="48" height="9" rx="4.5"/>
+  </g>
+  <g fill="#eda77c">
+    <rect x="156" y="99" width="78" height="9" rx="4.5"/><rect x="188" y="159" width="96" height="9" rx="4.5"/>
+    <rect x="172" y="199" width="60" height="9" rx="4.5"/>
+  </g>
+  <g fill="#d6e6e8">
+    <rect x="160" y="119" width="118" height="9" rx="4.5"/><rect x="116" y="139" width="86" height="9" rx="4.5"/>
+    <rect x="210" y="139" width="34" height="9" rx="4.5"/><rect x="136" y="179" width="72" height="9" rx="4.5"/>
+    <rect x="96" y="219" width="22" height="9" rx="4.5"/>
+  </g>
+  <rect x="96" y="237" width="9" height="15" fill="#eda77c"/>
+
+  <!-- Hinges -->
+  <rect x="88" y="284" width="56" height="16" rx="4" fill="#5d7f87"/>
+  <rect x="316" y="284" width="56" height="16" rx="4" fill="#5d7f87"/>
+
+  <!-- Base half, cover removed -->
+  <rect x="44" y="298" width="372" height="262" rx="14" fill="#f4f8f8" stroke="#10242b" stroke-width="3"/>
+  <rect x="58" y="312" width="344" height="234" rx="7" fill="#dfe9ea"/>
+
+  <!-- Mainboard -->
+  <path d="M70 324H278V372L292 386V452H70Z" fill="#0f5666"/>
+  <g fill="none" stroke="#3f8492" stroke-width="2" stroke-linejoin="round">
+    <path d="M118 344H150L160 354H176"/><path d="M118 352H146L158 364H176"/>
+    <path d="M200 398V418H226"/><path d="M210 398V410H226"/>
+    <path d="M186 398V414H166"/><path d="M244 334V344H262"/>
+  </g>
+  <g fill="#10242b">
+    <rect x="240" y="350" width="22" height="16" rx="2"/><rect x="252" y="392" width="28" height="14" rx="2"/>
+    <rect x="84" y="376" width="16" height="16" rx="2"/>
+  </g>
+  <g fill="#eda77c">
+    <rect x="112" y="376" width="6" height="10" rx="1"/><rect x="122" y="376" width="6" height="10" rx="1"/>
+    <rect x="132" y="376" width="6" height="10" rx="1"/><rect x="142" y="376" width="6" height="10" rx="1"/>
+  </g>
+
+  <!-- Wireless card and antenna wires -->
+  <path d="M94 336V318C94 308 100 304 100 298" fill="none" stroke="#10242b" stroke-width="2.5"/>
+  <path d="M104 336V320C104 310 112 306 112 298" fill="none" stroke="#8aa5ab" stroke-width="2.5"/>
+  <rect x="82" y="334" width="34" height="28" rx="2" fill="#f4f8f8"/>
+  <path d="M91 351a9 9 0 0 1 16 0M95 354a5 5 0 0 1 8 0" fill="none" stroke="#0f5666" stroke-width="2" stroke-linecap="round"/>
+
+  <!-- Processor, heat pipe, fan -->
+  <path d="M199 376H262C292 376 286 340 322 340H372" fill="none" stroke="#8a4219" stroke-width="16" stroke-linecap="round"/>
+  <path d="M199 376H262C292 376 286 340 322 340H372" fill="none" stroke="#cf7a48" stroke-width="11" stroke-linecap="round"/>
+  <rect x="176" y="352" width="46" height="46" rx="3" fill="#cf7a48" stroke="#8a4219" stroke-width="2.5"/>
+  <rect x="187" y="363" width="24" height="24" rx="2" fill="#eda77c"/>
+  <rect x="302" y="324" width="90" height="14" rx="2" fill="#8aa5ab"/>
+  <path d="M310 324V338M318 324V338M326 324V338M334 324V338M342 324V338M350 324V338M358 324V338M366 324V338M374 324V338M382 324V338" stroke="#dfe9ea" stroke-width="2"/>
+  <circle cx="347" cy="393" r="46" fill="#10242b"/>
+  <circle cx="347" cy="393" r="39" fill="#dfe9ea"/>
+  <g transform="translate(347 393)">
+    <use href="#blade"/><use href="#blade" transform="rotate(45)"/><use href="#blade" transform="rotate(90)"/>
+    <use href="#blade" transform="rotate(135)"/><use href="#blade" transform="rotate(180)"/><use href="#blade" transform="rotate(225)"/>
+    <use href="#blade" transform="rotate(270)"/><use href="#blade" transform="rotate(315)"/>
+    <circle r="11" fill="#10242b"/><circle r="4" fill="#8aa5ab"/>
+  </g>
+
+  <!-- Memory and storage -->
+  <g>
+    <rect x="80" y="404" width="82" height="16" rx="1.5" fill="#2f7f63"/>
+    <rect x="80" y="426" width="82" height="16" rx="1.5" fill="#2f7f63"/>
+    <g fill="#10242b">
+      <rect x="86" y="407" width="14" height="8"/><rect x="104" y="407" width="14" height="8"/><rect x="124" y="407" width="14" height="8"/><rect x="142" y="407" width="14" height="8"/>
+      <rect x="86" y="429" width="14" height="8"/><rect x="104" y="429" width="14" height="8"/><rect x="124" y="429" width="14" height="8"/><rect x="142" y="429" width="14" height="8"/>
+    </g>
+    <path d="M82 418.5H160M82 440.5H160" stroke="#eda77c" stroke-width="3" stroke-dasharray="3 1.5"/>
+  </g>
+  <rect x="180" y="420" width="100" height="22" rx="2" fill="#10242b"/>
+  <rect x="190" y="424" width="46" height="14" rx="1" fill="#f4f8f8"/>
+  <path d="M195 429H229M195 433H218" stroke="#5d7f87" stroke-width="2"/>
+  <rect x="244" y="425" width="13" height="12" fill="#3d626b"/><rect x="261" y="425" width="13" height="12" fill="#3d626b"/>
+
+  <!-- Battery -->
+  <path d="M222 466V452M230 466V452M238 466V452" stroke="#cf7a48" stroke-width="3"/>
+  <rect x="70" y="464" width="320" height="70" rx="6" fill="#29464f"/>
+  <g fill="#3a5c66">
+    <rect x="78" y="472" width="98" height="54" rx="4"/><rect x="181" y="472" width="98" height="54" rx="4"/><rect x="284" y="472" width="98" height="54" rx="4"/>
+  </g>
+  <path d="M93 499H107M100 492V506M353 499H367" stroke="#d6e6e8" stroke-width="3" stroke-linecap="round"/>
+
+  <!-- Empty screw posts -->
+  <g fill="#8aa5ab" stroke="#10242b" stroke-width="2">
+    <circle cx="58" cy="312" r="5"/><circle cx="402" cy="312" r="5"/><circle cx="58" cy="546" r="5"/><circle cx="402" cy="546" r="5"/>
+    <circle cx="402" cy="450" r="5"/>
+  </g>
+
+  <!-- Screwdriver -->
+  <g transform="rotate(5 482 200)">
+    <rect x="477.500" y="190" width="9" height="136" fill="#8aa5ab"/>
+    <path d="M477.500 326H486.500L484 342H480Z" fill="#5d7f87"/>
+    <path d="M466 64Q466 50 482 50Q498 50 498 64V158Q498 170 490 176V192H474V176Q466 170 466 158Z" fill="#b4602f"/>
+    <path d="M474 70V152M482 66V156M490 70V152" stroke="#8a4219" stroke-width="3" stroke-linecap="round"/>
+  </g>
+
+  <!-- Tray with the removed screws -->
+  <rect x="442" y="440" width="80" height="104" rx="12" fill="#b7cbce" stroke="#8aa5ab" stroke-width="2"/>
+  <use href="#screw" x="464" y="464"/><use href="#screw" x="496" y="474"/><use href="#screw" x="470" y="496"/>
+  <use href="#screw" x="500" y="508"/><use href="#screw" x="466" y="524"/>
+</svg>
