@@ -133,6 +133,18 @@
       </div>
     </section>
 
+    <section class="section steps-band" id="how" aria-labelledby="how-title">
+      <div class="wrap">
+        <h2 id="how-title">How it works</h2>
+        <ol class="steps">
+          <li><h3>You write to me</h3><p>Describe the problem or the idea in your own words. Technical terms are not needed.</p></li>
+          <li><h3>I ask questions</h3><p>A few short questions help me understand what is happening and what you need.</p></li>
+          <li><h3>We agree on the work</h3><p>You know what I plan to do before I start.</p></li>
+          <li><h3>I do it and explain it</h3><p>You get the result with a plain explanation of what changed.</p></li>
+        </ol>
+      </div>
+    </section>
+
     <section class="section section-tint" id="project" aria-labelledby="project-title">
       <div class="wrap">
         <div class="section-head">
@@ -269,10 +281,98 @@
       </div>
     </section>
 
-    <section class="section" id="about" aria-labelledby="about-title">
+    <section class="section" id="more-projects" aria-labelledby="more-title">
+      <div class="wrap">
+        <div class="section-head">
+          <h2 id="more-title">More projects</h2>
+          <p>Three tools I made for everyday tasks. Their interfaces are in Uzbek, and the code is open on GitHub.</p>
+        </div>
+        <ul class="work-grid">
+          <li class="work">
+            <div class="work-art art-letters" aria-hidden="true">
+              <span>oʻ</span><i></i><b>ö</b>
+              <span>ch</span><i></i><b>ç</b>
+            </div>
+            <div class="work-body">
+              <h3>Alifbo Konverter</h3>
+              <p>A Windows app that converts Uzbek text in Word files from the current Latin alphabet to the new one. It keeps the formatting, leaves the original file unchanged and works offline.</p>
+              <p class="work-tech">Python, Windows</p>
+              <p class="work-links"><a href="https://github.com/Kaumovzabbor/alifbochanger">View the code<span class="visually-hidden"> of Alifbo Konverter</span></a></p>
+            </div>
+          </li>
+          <li class="work">
+            <div class="work-art art-ledger" aria-hidden="true">
+              <svg viewBox="0 0 240 120" focusable="false">
+                <rect x="20" y="14" width="200" height="106" fill="#fff"/>
+                <path d="M20 40H220M20 67H220M20 94H220M100 14V120M140 14V120M180 14V120" stroke="#bccdd0" stroke-width="2"/>
+                <path d="M32 54H78M32 81H70M32 107H84M112 27H128M152 27H168M192 27H208" stroke="#5d7f87" stroke-width="6" stroke-linecap="round"/>
+                <path d="M112 54l6 6 11-12M152 54l6 6 11-12M112 81l6 6 11-12M112 107l6 6 11-12M152 107l6 6 11-12M192 107l6 6 11-12" fill="none" stroke="#8f431a" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+              </svg>
+            </div>
+            <div class="work-body">
+              <h3>To'lovlar daftari</h3>
+              <p>A payment notebook for Android. It keeps a table of teachers and months where each payment is marked as paid. It works without internet, and the data stays on the phone.</p>
+              <p class="work-tech">JavaScript, React, Capacitor</p>
+              <p class="work-links"><a href="https://github.com/Kaumovzabbor/tolovlar-daftari">View the code<span class="visually-hidden"> of To'lovlar daftari</span></a></p>
+            </div>
+          </li>
+          <li class="work">
+            <div class="work-art art-test" aria-hidden="true">
+              <svg viewBox="0 0 240 120" focusable="false">
+                <path d="M20 120V26a10 10 0 0 1 10-10H210a10 10 0 0 1 10 10V120Z" fill="#fff"/>
+                <path d="M20 40V26a10 10 0 0 1 10-10H210a10 10 0 0 1 10 10V40Z" fill="#10242b"/>
+                <path d="M34 40V30a5 5 0 0 1 5-5H93a5 5 0 0 1 5 5V40Z" fill="#fff"/>
+                <path d="M46 33H86" stroke="#8f431a" stroke-width="5" stroke-linecap="round"/>
+                <path d="M120 52L152 108H88Z" fill="#eda77c" stroke="#8f431a" stroke-width="4" stroke-linejoin="round"/>
+                <path d="M120 72V88M120 97V98" stroke="#10242b" stroke-width="6" stroke-linecap="round"/>
+              </svg>
+            </div>
+            <div class="work-body">
+              <h3>Nazoratchi</h3>
+              <p>An online test page that notices when a student leaves the test tab or full screen. It shows a warning and adds the event to the report. It records such events but cannot prevent cheating.</p>
+              <p class="work-tech">HTML, CSS, JavaScript</p>
+              <p class="work-links"><a href="https://kaumovzabbor.github.io/newtesting/">Open the site<span class="visually-hidden"> Nazoratchi</span></a> <a href="https://github.com/Kaumovzabbor/newtesting">View the code<span class="visually-hidden"> of Nazoratchi</span></a></p>
+            </div>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="section section-tint" id="about" aria-labelledby="about-title">
       <div class="wrap about-grid">
         <h2 id="about-title">About</h2>
-        <p class="about-text">I'm Jabbor Kayumov, a software developer and computer repair technician from Tashkent, Uzbekistan. I provide coding and computer-maintenance services, and I want to apply practical AI tools to everyday technical and administrative tasks. I'm interested in learning how to use Claude to streamline the routine parts of that work.</p>
+        <div>
+          <p class="about-text">I'm Jabbor Kayumov, a software developer and computer repair technician from Tashkent, Uzbekistan. I write code and look after computers, so I can help with a program as well as the machine it runs on.</p>
+          <p class="about-more">I like small, practical tools: a converter that saves retyping, a notebook that replaces a paper table, a page that does one job well. I also want to apply practical AI tools to everyday technical and administrative tasks.</p>
+          <h3 class="tools-title">What I have used in my projects</h3>
+          <ul class="tools">
+            <li>HTML</li><li>CSS</li><li>JavaScript</li><li>React</li><li>Python</li><li>Capacitor for Android</li><li>GitHub Actions</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="questions" aria-labelledby="questions-title">
+      <div class="wrap about-grid">
+        <h2 id="questions-title">Common questions</h2>
+        <div class="faq">
+          <details open>
+            <summary>What if I cannot explain the problem?</summary>
+            <p>Write what you see: what you were doing, what happened and any message on the screen. A photo of the screen helps too, as long as it shows nothing private.</p>
+          </details>
+          <details>
+            <summary>What should I do before a computer is repaired?</summary>
+            <p>If it still works, copy your important files to another drive or to cloud storage. If it smells of burning or the battery is swollen, switch it off, unplug it and do not charge it.</p>
+          </details>
+          <details>
+            <summary>Can a small task be automated?</summary>
+            <p>Often, if the steps are the same each time. Send me the steps you follow now and I will tell you whether a script or a template makes sense.</p>
+          </details>
+          <details>
+            <summary>Does PC Repair Helper replace a technician?</summary>
+            <p>No. It is a demonstration that suggests general checks. It cannot see or measure your computer.</p>
+          </details>
+        </div>
       </div>
     </section>
 
@@ -306,7 +406,7 @@
   <footer class="site-footer">
     <div class="wrap footer-row">
       <p><strong>Jabbor Kayumov</strong><br>Software Developer &amp; Computer Repair Technician</p>
-      <p><a href="#top">Back to top</a></p>
+      <p class="footer-links"><a href="https://github.com/Kaumovzabbor">GitHub</a> <a href="#top">Back to top</a></p>
     </div>
   </footer>
 </body>
