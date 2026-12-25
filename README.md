@@ -59,3 +59,4 @@ Send a test message to `info@kayumov.dpdns.org` and confirm that it arrives.
 - The page has no analytics, cookies or forms that submit data.
 - The font is Atkinson Hyperlegible Next, used under the SIL Open Font License
   (`assets/fonts/OFL.txt`). The illustration and icons were drawn for this site.
+- The screenshots show the author's own projects. The payment table contains sample data.

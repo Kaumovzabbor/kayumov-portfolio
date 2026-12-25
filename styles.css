@@ -714,21 +714,17 @@ input[type="checkbox"] {
 }
 
 .work-art {
-  display: flex;
-  align-items: flex-end;
-  justify-content: center;
-  height: 168px;
-}
-
-.work-art svg {
   display: block;
-  width: 280px;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 4 / 3;
+  border-bottom: 1px solid var(--line);
 }
 
 .art-letters {
   display: grid;
   grid-template-columns: auto 36px auto;
-  align-content: center;
+  place-content: center;
   align-items: center;
   gap: 4px 18px;
   background: var(--teal);
@@ -746,9 +742,6 @@ input[type="checkbox"] {
 .art-letters b {
   color: var(--copper-light);
 }
-
-.art-ledger { background: #a9c6ca; }
-.art-test { background: var(--copper-light); }
 
 .work-body {
   display: flex;
